@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d67">
+  <title>Distribuidora Fragueiro · Mayorista en Córdoba</title>
+  <meta name="description" content="Explorá los rubros de Distribuidora Fragueiro y armá una consulta mayorista para tu comercio en Córdoba.">
+  <link rel="icon" href="./src/assets/simbolo.png">
+  <link rel="preload" href="./src/assets/tipos/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./src/estilos.css">
+  <script type="module" src="./src/catalogo.js"></script>
+</head>
+<body>
+  <a class="salto" href="#principal">Saltar al contenido</a>
+  <header id="inicio">
+    <div class="franja"><div class="contenedor franja-int">
+      <span><i data-icon="pin"></i>Córdoba Capital y alrededores</span>
+      <a href="https://wa.me/5493513286171" target="_blank" rel="noopener"><i data-icon="whatsapp"></i>Hablar con ventas</a>
+    </div></div>
+    <div class="contenedor cabecera">
+      <a class="identidad" aria-label="Distribuidora Fragueiro, inicio" href="#inicio">
+        <img src="./src/assets/simbolo.png" alt="" width="60" height="32">
+        <span class="logotipo"><small>DISTRIBUIDORA</small><strong>FRAGUEIRO</strong></span>
+      </a>
+      <form id="busqueda-top" role="search" aria-label="Buscar en el catálogo">
+        <input id="q-top" type="search" placeholder="Buscá un producto, una marca o un rubro" aria-label="Producto, marca o rubro" autocomplete="off">
+        <button aria-label="Buscar" title="Buscar"><i data-icon="search"></i></button>
+      </form>
+      <button class="lista-btn" data-pedido><i data-icon="list"></i><span>Mi lista</span><span data-contador>0</span></button>
+    </div>
+    <div class="nav-exterior"><nav class="contenedor menu" aria-label="Navegación principal">
+      <a href="#catalogo" class="nav-catalogo"><i data-icon="grid"></i>Catálogo</a>
+      <a href="#ofertas" class="nav-ofertas"><i data-icon="ticket"></i>Ofertas</a>
+      <a href="#empresa">La distribuidora</a>
+      <a href="#contacto">Contacto</a>
+      <span class="nav-origen">Alta Córdoba <b>·</b> Desde 1988</span>
+    </nav></div>
+  </header>
+  <main id="principal">
+    <div id="inicio-vista">
+      <section class="contenedor hero" aria-labelledby="portada-titulo">
+        <div class="hero-arte" aria-hidden="true">
+          <img src="./src/assets/portada.webp" alt="" width="2100" height="700" fetchpriority="high">
+          <div class="sello-caja"><img src="./src/assets/simbolo.png" alt=""><span>FRAGUEIRO</span></div>
+        </div>
+        <div class="hero-texto">
+          <p class="ceja hero-ceja"><span class="rayas"></span>Distribución mayorista</p>
+          <h1 id="portada-titulo">Tu negocio,<br><em>bien surtido.</em></h1>
+          <p class="hero-bajada">Alimentos, bebidas y artículos esenciales para almacenes, kioscos y autoservicios de Córdoba.</p>
+          <div class="hero-acciones">
+            <a href="#catalogo" class="btn amarillo"><i data-icon="grid"></i>Explorar catálogo</a>
+            <a href="#ofertas" class="btn claro"><i data-icon="ticket"></i>Ver ofertas</a>
+          </div>
+        </div>
+      </section>
+      <section class="contenedor seccion rubros" aria-labelledby="rubros-titulo">
+        <div class="encabezado"><div><p class="ceja"><span class="rayas"></span>Nuestros rubros</p><h2 id="rubros-titulo">Comprá por categoría</h2></div></div>
+        <div id="rubros-grilla" class="rubros-grilla"></div>
+      </section>
+      <section class="catalogo-portada" aria-labelledby="muestra-titulo"><div class="contenedor seccion">
+        <div class="encabezado"><div><p class="ceja"><span class="rayas"></span>Selección del catálogo</p><h2 id="muestra-titulo">Para tu próxima reposición</h2></div><a class="enlace" href="#catalogo">Ver catálogo</a></div>
+        <div id="destacados-lista" class="productos"></div>
+      </div></section>
+      <section id="ofertas" class="contenedor ofertas seccion" aria-labelledby="ofertas-titulo">
+        <div class="promo">
+          <div class="promo-texto"><p class="ceja"><i data-icon="ticket"></i>Promociones mayoristas</p>
+            <h2 id="ofertas-titulo">Ofertas de la semana</h2>
+            <p>Escribinos por WhatsApp para recibir el folleto con las ofertas semanales y de temporada para tu comercio.</p>
+            <a class="btn promo-whatsapp" href="https://wa.me/5493513286171?text=%C2%A1Hola%2C%20Fragueiro!%20%C2%BFMe%20pasan%20el%20folleto%20de%20ofertas%20vigente%20para%20mi%20comercio%3F%20Gracias." target="_blank" rel="noopener"><i data-icon="whatsapp"></i>Pedir folleto por WhatsApp</a>
+          </div>
+          <div class="promo-arte" aria-hidden="true"><div class="vale sombra-vale"></div><div class="vale"><div class="vale-tal"><span>FRAGUEIRO</span></div><div class="vale-signo">%</div><div class="vale-barra"></div></div></div>
+        </div>
+      </section>
+      <section id="empresa" class="contenedor empresa seccion" aria-labelledby="empresa-titulo">
+        <figure><img src="./src/assets/institucional.webp" alt="Salón de ventas de Fragueiro con mercadería de almacén exhibida por caja." loading="lazy" width="571" height="624"><figcaption><i data-icon="pin"></i>Salón de ventas · Alta Córdoba</figcaption></figure>
+        <div class="empresa-texto"><p class="ceja"><span class="rayas"></span>La distribuidora</p><h2 id="empresa-titulo">Desde Alta Córdoba,<br>junto al comercio de barrio.</h2>
+          <p>Fragueiro nació en 1988 para abastecer a los comercios minoristas de Córdoba. Hoy, desde nuestro depósito y salón de ventas en Alta Córdoba, atendemos también a negocios de Villa Allende, Saldán, La Calera y Malvinas Argentinas.</p>
+          <dl class="cifras"><div><dt>1.200</dt><dd>artículos aprox.</dd></div><div><dt>+1.800</dt><dd>comercios atendidos</dd></div></dl>
+        </div>
+      </section>
+    </div>
+    <section id="catalogo-vista" class="contenedor catalogo-vista" hidden aria-labelledby="titulo-catalogo">
+      <p class="migas"><a href="#inicio">Inicio</a><span>/</span>Catálogo</p>
+      <p class="ceja"><span class="rayas"></span>Distribuidora Fragueiro</p>
+      <h1 id="titulo-catalogo">Catálogo mayorista</h1>
+      <p class="subtitulo">Explorá una selección del surtido. Elegí las cantidades que necesitás y consultá precio y disponibilidad con ventas.</p>
+      <div class="filtros">
+        <label>Buscar productos<span class="campo-buscar"><i data-icon="search"></i><input type="search" id="catalogo-buscar" placeholder="Producto o marca" autocomplete="off"></span></label>
+        <label>Rubro<span class="campo-select"><select id="rubro-select" aria-label="Filtrar por rubro"><option value="">Todos los rubros</option></select><i data-icon="chevron"></i></span></label>
+        <button id="limpiar-filtros" class="enlace" type="button">Limpiar filtros</button>
+      </div>
+      <p id="resultados-resumen" role="status"></p>
+      <div class="productos" id="productos-lista"></div>
+      <a id="catalogo-completo" class="enlace catalogo-original" href="https://distribuidorafragueiro.com.ar/tienda/" rel="noopener" target="_blank">Ver catálogo completo de Fragueiro</a>
+    </section>
+  </main>
+  <footer id="contacto"><div class="contenedor pie">
+    <div><a class="identidad" aria-label="Distribuidora Fragueiro, inicio" href="#inicio"><img src="./src/assets/simbolo.png" alt="" width="60" height="32"><span class="logotipo"><small>DISTRIBUIDORA</small><strong>FRAGUEIRO</strong></span></a><p>Distribución mayorista en Córdoba.</p></div>
+    <div><h2>Salón de ventas</h2><p>Lope de Vega 365, Alta Córdoba<br>Córdoba Capital, Argentina</p><a class="pie-link" href="https://maps.google.com/?q=Fragueiro+Mayorista+SA+Lope+de+Vega+365+Cordoba" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div><h2>Contacto comercial</h2><p><a href="tel:+543514717545">(0351) 471-7545</a></p><a class="pie-link" href="https://wa.me/5493513286171" target="_blank" rel="noopener"><i data-icon="whatsapp"></i>Consultar por WhatsApp</a></div>
+  </div></footer>
+  <dialog id="pedido" aria-labelledby="lista-titulo"><div class="dialogo-int">
+    <div class="dialogo-cab"><div><p class="ceja"><span class="rayas"></span>Consulta mayorista</p><h2 id="lista-titulo">Mi lista</h2></div><button id="pedido-cerrar" class="icono-btn" aria-label="Cerrar mi lista"><i data-icon="x"></i></button></div>
+    <div id="pedido-items"></div>
+    <div class="dialogo-pie"><p id="pedido-resumen"></p><a id="pedido-whatsapp" class="btn amarillo" href="https://wa.me/5493513286171" rel="noopener" target="_blank"><i data-icon="whatsapp"></i>Consultar por WhatsApp</a></div>
+  </div></dialog>
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+</body>
+</html>
